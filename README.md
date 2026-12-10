@@ -59,7 +59,7 @@ transformation renvoie un nouvel automate, ce qui permet d'enchaîner
 
 ```bash
 # 1. récupérer le dépôt
-git clone https://github.com/VOTRE-COMPTE/automata-extensions.git
+git clone https://github.com/mo7chinaaa/automata-extensions.git
 cd automata-extensions
 
 # 2. (recommandé) créer un environnement virtuel
