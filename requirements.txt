@@ -1,0 +1,4 @@
+automata-lib==9.2.0
+pygraphviz
+coloraide
+pytest
